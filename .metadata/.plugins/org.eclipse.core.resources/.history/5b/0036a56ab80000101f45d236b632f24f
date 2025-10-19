@@ -1,0 +1,10 @@
+
+public class CreateATable {
+
+	public static void main(String[] args) {
+		
+		
+		String createTable=  "CREATE  TABLE book ("+ " id INT NOT NULL PRIMARY KEY  AUTO_INCREAMENT,"+"bname VARCHAR(50) NOT NULL,"+"bprice INT(200)"))";
+	}
+
+}

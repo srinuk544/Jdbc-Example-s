@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="MavenProjectWizardLocationPage">
+		<list key="location">
+			<item value="C:\Program Files\Java\sts-4.21.1.RELEASE\JDBC\JDBCUpdateTableExample"/>
+			<item value="C:\Program Files\Java\sts-4.21.1.RELEASE\JDBC\JDBCSelectDataExample"/>
+			<item value="C:\Program Files\Java\sts-4.21.1.RELEASE\JDBC\InsertDataIntoTableExample1"/>
+			<item value="C:\Program Files\Java\sts-4.21.1.RELEASE\JDBC\JDBC-CreateTableExample1"/>
+			<item value="C:\Program Files\Java\sts-4.21.1.RELEASE\JDBC\Jdbc-prepareStatement\src\PreparedStatementExample.java"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="MavenProjectWizardArchetypePage">
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="Maven2ProjectWizardArchifactPage">
+		<list key="package">
+		</list>
+		<list key="groupId">
+		</list>
+		<list key="artifactId">
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+		<list key="version">
+			<item value="0.0.1-SNAPSHOT"/>
+		</list>
+	</section>
+	<section name="MavenProjectWizardArtifactPage">
+		<list key="groupId">
+			<item value="com.db"/>
+			<item value="com.test"/>
+			<item value="com.jdbc"/>
+			<item value="JDBC-CreateTableExample1"/>
+			<item value="com.example"/>
+		</list>
+		<list key="name">
+		</list>
+		<list key="artifactId">
+			<item value="JDBCPreparedStatementExamples"/>
+			<item value="JDBCUpdateTableExample"/>
+			<item value="JDBCUpdateExample"/>
+			<item value="JDBCSelectDataExample"/>
+			<item value="InsertDataIntoTableExample1"/>
+			<item value="com.jdbc"/>
+			<item value="springmvcdemo"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+		<list key="version">
+			<item value="0.0.1-SNAPSHOT"/>
+		</list>
+	</section>
+	<section name="org.eclipse.m2e.core.pom.overview">
+	</section>
+	<section name="org.eclipse.m2e.core.pom.dependencies">
+	</section>
+</section>

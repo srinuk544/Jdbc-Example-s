@@ -1,0 +1,7 @@
+INDEX VERSION 1.134+C:\Program Files\Java\sts-4.21.1.RELEASE\JDBC\.metadata\.plugins\org.eclipse.jdt.core
+1325015944.index
+1420330239.index
+744987134.index
+1531884731.index
+1865797976.index
+500537454.index

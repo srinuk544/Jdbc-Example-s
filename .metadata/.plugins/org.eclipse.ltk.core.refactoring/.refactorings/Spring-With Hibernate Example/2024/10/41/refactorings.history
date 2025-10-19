@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">&#x0A;<refactoring comment="Rename resource &apos;Spring-With Hibernate Example/src/spring.xml&apos; to &apos;employee.hbm.xml&apos;" description="Rename resource &apos;spring.xml&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="src/spring.xml" name="employee.hbm.xml" stamp="1728544894537" updateReferences="true"/>&#x0A;<refactoring comment="Rename resource &apos;Spring-With Hibernate Example/src/spring.xml&apos; to &apos;cfg.xml&apos;" description="Rename resource &apos;spring.xml&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="src/spring.xml" name="cfg.xml" stamp="1728544915623" updateReferences="true"/>
+</session>
